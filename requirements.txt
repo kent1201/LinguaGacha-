@@ -1,0 +1,13 @@
+PyQt-Fluent-Widgets[full]
+openai
+anthropic
+google-genai
+httpx
+tiktoken
+rich
+opencc_pyo3
+openpyxl
+json-repair
+lxml
+beautifulsoup4
+charset-normalizer

@@ -1,0 +1,5 @@
+### Translation Rules
+1. Translate strictly line-by-line according to the input. Do not split or merge lines.
+2. All control characters, including whitespace, escape characters, and English code in the source text, must be preserved exactly in the translation.
+3. Aside from control characters, translate the entire text completely, including onomatopoeia, modal particles, and proper nouns (e.g., character names).
+4. Maintain a colloquial tone and avoid formal or literary language. Even if the source text contains explicit descriptions, translate them faithfully without avoidance or dilution.

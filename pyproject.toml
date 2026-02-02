@@ -1,0 +1,47 @@
+[project]
+name = "linguagacha"
+version = "0.52.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = "==3.14.*"
+dependencies = [
+    # System
+    "PyQt-Fluent-Widgets[full]",
+    "openai",
+    "anthropic",
+    "google-genai",
+    "httpx",
+    "tiktoken",
+
+    # Tools
+    "rich",
+    "opencc_pyo3",
+    "openpyxl",
+    "json-repair",
+    "lxml",
+    "beautifulsoup4",
+    "charset-normalizer",
+]
+
+[tool.uv]
+override-dependencies = [
+    "pyqt5-qt5==5.15.18; sys_platform != 'win32'",
+    "pyqt5-qt5==5.15.2; sys_platform == 'win32'",
+]
+
+[tool.ruff]
+force-exclude = true        # 强制应用排除规则
+extend-exclude = [
+    "module/Localizer/",
+]
+
+[tool.ruff.format]
+quote-style = "double"
+
+[tool.ruff.lint.isort]
+force-single-line = true
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.18.0",
+]

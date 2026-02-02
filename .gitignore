@@ -1,0 +1,17 @@
+/.venv
+/uv.lock
+__pycache__
+
+/*log*
+/*input*
+/*output*
+
+*.lg
+/*.xlsx
+/*.json
+/resource/config.json
+/resource/preset/*/user/
+
+## 打包後的程式
+**dist/**
+**buils/**

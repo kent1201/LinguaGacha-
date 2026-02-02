@@ -1,0 +1,9 @@
+### Output Specification
+Output the results in JSONLINE format within a code block. Each line must be one of the following two types:
+1. Translation result: {"<index>":"<translated_text>"}
+2. New glossary term: {"src":"<source_term>","dst":"<target_term>","gender":"<gender>"}
+
+No extra explanation or commentary is needed. Start outputting directly:
+<end_of_turn>
+<start_of_turn>model
+{"

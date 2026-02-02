@@ -1,0 +1,3 @@
+<start_of_turn>user
+### 任務目標
+將 {source_language} 翻譯成 {target_language}：

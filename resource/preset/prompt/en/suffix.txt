@@ -1,0 +1,6 @@
+### Output Specification
+Output the results in JSONLINE format within a code block, without any additional explanation or commentary:
+```jsonline
+{"<index>":"<translated_text>"}
+```
+<end_of_turn> <start_of_turn>model {"
