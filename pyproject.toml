@@ -43,5 +43,6 @@ force-single-line = true
 
 [dependency-groups]
 dev = [
+    "opencc-python-reimplemented>=0.1.7",
     "pyinstaller>=6.18.0",
 ]
